@@ -1,5 +1,8 @@
 ```
 # 🌤️ Clima API - PUC Minas
+# Alunos:
+# Iury Emanuel Alves da Silva
+# Sofia Vassallo de Andrade
 
 API REST desenvolvida em **Java** com **Spring Boot** para consulta de dados meteorológicos em tempo real e previsões, integrando-se à API externa [Open-Meteo](https://open-meteo.com/).
 
